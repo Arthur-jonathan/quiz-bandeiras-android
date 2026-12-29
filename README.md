@@ -1,10 +1,46 @@
-﻿# Quiz das Bandeiras — Jogo Mobile Android
+<div align="center">
+  <h1>Quiz das Bandeiras — Jogo Educativo Android</h1>
+  <p><strong>Jogo mobile nativo em Java (Android Studio) com múltiplas Activities, rodadas de identificação de bandeiras em alta definição e sistema de ranking.</strong></p>
 
-Aplicativo Android desenvolvido em **Java (Android Studio)** com múltiplas telas (Activities), rodada interativa de perguntas e respostas com bandeiras e tela dedicada de ranking/pontuação.
+  <p>
+    <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android&logoColor=0f172a" alt="Android" />
+    <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+    <img src="https://img.shields.io/badge/Mobile_UI-1e293b?style=flat-square" alt="UI Mobile" />
+  </p>
 
-> **Portfólio 3D Interativo:** [arthur-jonathan.github.io](https://arthur-jonathan.github.io/)
+  <p>
+    <a href="https://arthur-jonathan.github.io/demos/quiz-bandeiras.html">
+      <img src="https://img.shields.io/badge/Jogar_Agora_no_Navegador-131a29?style=for-the-badge&logo=googlechrome&logoColor=c1f17b" alt="Jogar Quiz" />
+    </a>
+  </p>
 
-## Tecnologias
-- Android Studio (Java)
-- Múltiplas Activities (`MainActivity`, `Tela_de_Perguntas`, `tela_de_ranking`)
-- Controle de pontuação, estado de jogo e assets visuais próprios
+  <img src="https://arthur-jonathan.github.io/assets/mobile/quiz-bandeiras.svg" alt="Quiz das Bandeiras Preview" width="100%" />
+</div>
+
+---
+
+## Sobre o Projeto
+
+Aplicativo Android nativo desenvolvido em **Java** para exercitar navegação entre múltiplas telas (`Intents`), controle de estado de partida, feedback visual imediato por resposta e classificação de jogadores em tela dedicada de ranking.
+
+## Estrutura de Telas (`Activities`)
+
+- **`MainActivity`:** identificação do jogador e início da partida.
+- **`Tela_de_Perguntas`:** motor de rodadas com exibição das bandeiras, validação das alternativas e soma da pontuação.
+- **`tela_de_ranking`:** consolidação do placar final, ranking e opção de nova rodada.
+
+## Como Executar
+
+1. Clone o repositório e abra no **Android Studio**:
+   ```bash
+   git clone https://github.com/Arthur-jonathan/quiz-bandeiras-android.git
+   ```
+2. Sincronize o Gradle e execute em qualquer emulador ou smartphone Android.
+
+> Jogue também direto pelo navegador na **[Demo Web do Quiz das Bandeiras](https://arthur-jonathan.github.io/demos/quiz-bandeiras.html)**.
+
+---
+
+<div align="center">
+  <sub>Desenvolvido por <strong>Arthur Lima</strong> · <a href="https://arthur-jonathan.github.io/">Portfólio 3D</a> · <a href="https://www.linkedin.com/in/arthur-jonathan-lima/">LinkedIn</a></sub>
+</div>
