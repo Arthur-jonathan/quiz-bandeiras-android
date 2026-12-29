@@ -9,6 +9,9 @@
   </p>
 
   <p>
+    <a href="https://github.com/Arthur-jonathan/quiz-bandeiras-android/releases/download/v1.0.0/QuizBandeiras-v1.0.apk">
+      <img src="https://img.shields.io/badge/%E2%AC%87_Baixar_APK_Android_(v1.0)-38bdf8?style=for-the-badge&logo=android&logoColor=09131f" alt="Baixar APK Quiz das Bandeiras" />
+    </a>
     <a href="https://arthur-jonathan.github.io/demos/quiz-bandeiras.html">
       <img src="https://img.shields.io/badge/Jogar_Agora_no_Navegador-131a29?style=for-the-badge&logo=googlechrome&logoColor=c1f17b" alt="Jogar Quiz" />
     </a>
@@ -29,7 +32,12 @@ Aplicativo Android nativo desenvolvido em **Java** para exercitar navegação en
 - **`Tela_de_Perguntas`:** motor de rodadas com exibição das bandeiras, validação das alternativas e soma da pontuação.
 - **`tela_de_ranking`:** consolidação do placar final, ranking e opção de nova rodada.
 
-## Como Executar
+## Instalar Direto no Celular Android (`.APK`)
+
+1. Baixe **[QuizBandeiras-v1.0.apk](https://github.com/Arthur-jonathan/quiz-bandeiras-android/releases/download/v1.0.0/QuizBandeiras-v1.0.apk)** na aba **[Releases](https://github.com/Arthur-jonathan/quiz-bandeiras-android/releases/tag/v1.0.0)**.
+2. Abra o arquivo no seu celular Android (7.0+) e toque em **Instalar** (funciona 100% offline!).
+
+## Como Executar pelo Android Studio
 
 1. Clone o repositório e abra no **Android Studio**:
    ```bash
