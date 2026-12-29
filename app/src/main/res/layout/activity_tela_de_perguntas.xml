@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/code_generated_image"
+    tools:context=".Tela_de_Perguntas">
+
+    <LinearLayout
+        android:layout_width="448dp"
+        android:layout_height="998dp"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp">
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quiz das Bandeiras"
+            android:textColor="@color/white"
+            android:textSize="24sp" />
+
+        <TextView
+            android:id="@+id/txtPergunta"
+            android:layout_width="match_parent"
+            android:layout_height="41dp"
+            android:text="Que país é este?"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+
+        <ImageView
+            android:id="@+id/imgBandeira"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:onClick="click"
+            app:srcCompat="@drawable/eua" />
+
+        <RadioGroup
+            android:id="@+id/rdgOpcoes"
+            android:layout_width="match_parent"
+            android:layout_height="314dp"
+            android:onClick="click">
+
+            <RadioButton
+                android:id="@+id/rdbPrimeiraOpcao"
+                android:layout_width="match_parent"
+                android:layout_height="79dp"
+                android:text="Reino Unido"
+                android:textColor="@color/white" />
+
+            <RadioButton
+                android:id="@+id/rdbSegundaOpcao"
+                android:layout_width="match_parent"
+                android:layout_height="71dp"
+                android:text="Estados Unidos"
+                android:textColor="@color/white" />
+
+            <RadioButton
+                android:id="@+id/rdbTerceiraOpcao"
+                android:layout_width="match_parent"
+                android:layout_height="83dp"
+                android:text="Grã-Bretanha"
+                android:textColor="@color/white" />
+
+            <RadioButton
+                android:id="@+id/rdbQuartaOpcao"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:text="América"
+                android:textColor="@color/white" />
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnResponder"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:backgroundTint="#5368A7"
+            android:text="RESPONDER" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
